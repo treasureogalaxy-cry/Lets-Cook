@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#00344a",
+                        "on-secondary-fixed": "#2a1700",
+                        "surface-dim": "#0b1326",
+                        "background": "#0b1326",
+                        "secondary-fixed": "#ffddb8",
+                        "on-secondary": "#472a00",
+                        "inverse-surface": "#dae2fd",
+                        "surface-container-low": "#131b2e",
+                        "on-surface": "#dae2fd",
+                        "primary-fixed": "#ffddb8",
+                        "on-background": "#dae2fd",
+                        "on-primary-fixed": "#2a1700",
+                        "inverse-primary": "#855300",
+                        "on-tertiary-fixed": "#001e2d",
+                        "error-container": "#93000a",
+                        "inverse-on-surface": "#283044",
+                        "surface-variant": "#2d3449",
+                        "on-error-container": "#ffdad6",
+                        "surface": "#0b1326",
+                        "secondary-container": "#62400f",
+                        "surface-tint": "#ffb95f",
+                        "on-tertiary-container": "#004966",
+                        "tertiary-container": "#1abdff",
+                        "surface-container-lowest": "#060e20",
+                        "on-secondary-container": "#ddac72",
+                        "surface-container": "#171f33",
+                        "primary-container": "#f59e0b",
+                        "tertiary-fixed": "#c5e7ff",
+                        "error": "#ffb4ab",
+                        "on-tertiary-fixed-variant": "#004c6a",
+                        "on-primary": "#472a00",
+                        "surface-bright": "#31394d",
+                        "on-primary-fixed-variant": "#653e00",
+                        "outline": "#a08e7a",
+                        "on-primary-container": "#613b00",
+                        "secondary-fixed-dim": "#f0bd82",
+                        "surface-container-high": "#222a3d",
+                        "secondary": "#f0bd82",
+                        "tertiary": "#8fd5ff",
+                        "on-secondary-fixed-variant": "#62400f",
+                        "on-error": "#690005",
+                        "on-surface-variant": "#d8c3ad",
+                        "primary": "#ffc174",
+                        "outline-variant": "#534434",
+                        "primary-fixed-dim": "#ffb95f",
+                        "tertiary-fixed-dim": "#7fd0ff",
+                        "surface-container-highest": "#2d3449"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-transition-bg {
+            background: linear-gradient(to bottom, rgba(11, 19, 38, 0.8) 0%, rgba(11, 19, 38, 0.4) 100%);
+        }
+        .glassmorphism {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0b1326]/60 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#F59E0B]" data-icon="restaurant">restaurant</span>
+<h1 class="text-xl font-bold tracking-tighter text-[#dae2fd]">LETSCOOK</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#dae2fd]/70 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="light_mode">light_mode</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto space-y-12">
+<!-- Hero Section -->
+<section class="space-y-4">
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-[-0.02em] leading-tight max-w-md">
+                What should you eat today?
+            </h2>
+<p class="text-on-surface-variant text-lg max-w-sm font-medium opacity-80">
+                Your pantry is ready. Your schedule is clear. Let's find the perfect match.
+            </p>
+</section>
+<!-- Continue Cooking Card (Focused UI Pattern) -->
+<section class="group">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-high p-6 md:p-8 flex flex-col md:flex-row gap-8 items-center border border-white/5 transition-all duration-300 hover:bg-surface-container-highest">
+<div class="w-full md:w-48 h-48 rounded-lg overflow-hidden shrink-0">
+<img alt="Cooking session" class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-500" data-alt="vibrant healthy bowl with fresh vegetables, quinoa, and poached egg, natural window light, overhead aesthetic shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY1_f0Dqb95j-VNbuYlVUQIMqcahQYdihr9Vd2x0bELJUjRkzfCWSAmujzH0omvl4iKk9arNClMYF7GnSd0iDvP9RFlkLoZA0CvT-XV88n5gynCbG9Sh2CyExWID7afL27ozgT6ZLvU3fcNjfHDlINRDWsUOGGCO7Wa97OCbRK0PFCkhklXVhNOvjmCUZz0JtkcPCjV4rbVw2lAp6H4UkGJ5bJ9vM21JcrjPijAiHsIstCoFa1WhI4zCtDNSMOSmyPRVrOzO08pLc"/>
+</div>
+<div class="flex-1 space-y-4">
+<div class="space-y-1">
+<span class="text-[10px] font-bold uppercase tracking-[0.1em] text-primary">Resume Session</span>
+<h3 class="text-2xl font-bold tracking-tight">Pan-Seared Salmon with Asparagus</h3>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex flex-col">
+<span class="text-xs text-on-surface-variant">Step</span>
+<span class="font-bold">3 of 7</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs text-on-surface-variant">Time Left</span>
+<span class="font-bold">12 mins</span>
+</div>
+</div>
+<button class="w-full md:w-auto px-8 py-3 rounded-lg bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold text-sm transition-all active:scale-95">
+                        Continue Cooking
+                    </button>
+</div>
+</div>
+</section>
+<!-- Intelligence Section (Asymmetric Bento-like Grid) -->
+<section class="space-y-8">
+<div class="flex justify-between items-end">
+<div class="space-y-1">
+<h4 class="text-sm font-bold uppercase tracking-widest text-primary-container">AI Recommendations</h4>
+<p class="text-on-surface-variant text-sm">Smart suggestions based on your available time and pantry.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Main Recommendation (Spans 8) -->
+<div class="md:col-span-8 bg-surface-container-low rounded-xl p-8 space-y-6 flex flex-col justify-between border border-white/5">
+<div class="flex justify-between items-start">
+<div class="space-y-4">
+<div class="inline-flex px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-[10px] font-bold uppercase tracking-wider">
+                                Best Value
+                            </div>
+<h3 class="text-3xl font-bold leading-tight">Spiced Chickpea &amp; Spinach Stew</h3>
+</div>
+<span class="material-symbols-outlined text-primary-container text-4xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 bg-surface-container-highest rounded-lg border border-white/5">
+<span class="block text-xs text-on-surface-variant mb-1 font-medium">Why this meal?</span>
+<p class="text-sm font-bold text-on-surface leading-relaxed">Uses 80% of your pantry. Only requires fresh spinach.</p>
+</div>
+<div class="p-4 bg-surface-container-highest rounded-lg border border-white/5">
+<span class="block text-xs text-on-surface-variant mb-1 font-medium">Efficiency</span>
+<p class="text-sm font-bold text-on-surface leading-relaxed">Ready in 15 mins. One-pot cleanup.</p>
+</div>
+</div>
+</div>
+<!-- Secondary Recommendation (Spans 4) -->
+<div class="md:col-span-4 bg-surface-container-low rounded-xl p-6 border border-white/5 flex flex-col justify-between">
+<div class="space-y-4">
+<div class="w-full h-40 rounded-lg overflow-hidden">
+<img alt="Pasta dish" class="w-full h-full object-cover" data-alt="close-up of creamy pasta carbonara with black pepper and parsley, soft dramatic lighting on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcgFj9xszSKKhYUHRyK5gIOYccA7lFRfQD5B0qagEmQVhcIq5b2VleddvLNFBUqngVfCAUa4E3zR8tOmuXa36eV3UTX9csURvMP75NVQTG3xuW6TN6pjCNQ2Gd1nmmoB0PGOdMzjc8HyCikRXFjFA5tqCXCM94K1I3sxpEWwbIfTFg2RfvoOnsrvW-iHuUX4UgSoknkzMl_Q2gE3oYwDlgYMscs1kZdq-b3kjSJkSALh_6dR_8LoiRqtjLSIkGw570XVsMK-HEJH4"/>
+</div>
+<h4 class="text-xl font-bold tracking-tight">Lemon Garlic Linguine</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">High intelligence match: Perfect for a low-energy evening.</p>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-sm font-bold">20 min</span>
+<button class="text-primary-container">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Third Recommendation (Spans 12) -->
+<div class="md:col-span-12 bg-surface-container-low rounded-xl p-6 flex flex-col md:flex-row md:items-center justify-between gap-6 border border-white/5">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="kitchen">kitchen</span>
+</div>
+<div>
+<h4 class="font-bold">Clear Your Pantry</h4>
+<p class="text-xs text-on-surface-variant">3 items expiring in 48 hours: Tomatoes, Basil, Mozzarella.</p>
+</div>
+</div>
+<button class="bg-surface-container-highest px-6 py-3 rounded-lg text-sm font-bold text-primary hover:opacity-80 transition-opacity">
+                        View Suggested Salad
+                    </button>
+</div>
+</div>
+</section>
+<!-- Library Preview (Editorial Layout) -->
+<section class="space-y-6">
+<div class="flex justify-between items-center">
+<h4 class="text-xl font-bold">From your Library</h4>
+<button class="text-xs font-bold uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">See All</button>
+</div>
+<div class="flex gap-6 overflow-x-auto pb-4 scrollbar-hide">
+<div class="min-w-[280px] space-y-3">
+<div class="aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-low">
+<img alt="Salad" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity duration-500" data-alt="Gourmet mediterranean salad with feta, olives and colorful tomatoes on a rustic dark plate, moody atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzTKTgmiIr0echRBvpSQFGWwybykMC_XQ7CSHIb3Im9BEbWrXSaYSkYJYjvDht2zXC6aSrHqIohvs30-Bq-C9y0LKa7RUOFdB2lMqwZuNj1HSA4UC8NjnWtOP8A-WmpOSGZXg2mP2QD1OjWZSYn4SSw2LzAHQOSuno7flNlxfMsmlUX1-MxItjjEt6NhqB5vrR0Ki_MjTTNMqLrhvpK5TfRMMEGw3QSJO8EcjlGoutpQdSBTRIn_jn5CH2JENl-pK9EhUpEJ380MU"/>
+</div>
+<div>
+<p class="text-[10px] font-bold text-primary-container uppercase tracking-tighter">Mediterranean</p>
+<h5 class="font-bold">Classic Greek Bowl</h5>
+</div>
+</div>
+<div class="min-w-[280px] space-y-3">
+<div class="aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-low">
+<img alt="Healthy Bowl" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity duration-500" data-alt="Overhead view of various colorful vegetable bowls arranged on a dark surface, vibrant greens and earthy tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyNbD4HlS_xinLMGbX3M10g04l03a8tqSMpfIIQuo4o66YnhYpZLyYY3O-5E6erfVJ46ip38T9MeYWV1JRCUpt6vkbd54jt9ic2iPm4NANkYV3AWqy4EpqAcXFHd0VxUhAIwcLxtu9Vr4jnNP1NqzIEXmvYs96JHMLfM3mSrLs7LGlQFD-yCOpFJ_Tbyerr8v1eXmTCK32jHy-apFOIu6YV0Ub21kJ3dJkHenHxoHuOg39auduDBzCtAp0QGnIndPhmm7AJHm93Ew"/>
+</div>
+<div>
+<p class="text-[10px] font-bold text-primary-container uppercase tracking-tighter">Plant-based</p>
+<h5 class="font-bold">Quinoa Energy Mix</h5>
+</div>
+</div>
+<div class="min-w-[280px] space-y-3">
+<div class="aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-low">
+<img alt="Steak" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity duration-500" data-alt="Sizzling pan-seared steak with rosemary and butter, steam rising, high contrast dark kitchen aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtz7LyMcQsuCyiFGdoV4sWHWz0MLV4i2iXWngay9XSBSow6OKugr6TSSL6-PghH1i2WG_ousIDuLzeC8N8rOjABZfJyiYmoGSwsWVwQGIfSofHQAtd-2yC2ErnS_xOL1P6d1vdjLob6LCqBsUmfwIbgz0p4v7IEWCURxhMOZBH8O3cKadl3CdlYLbLhTT1oIw9n03tvCLRQgDdK164u8E16MU55ukEnA6wqM_EMHQl0dftN-3DwCMKr2FxhTwlv9rdwpedT5gizBg"/>
+</div>
+<div>
+<p class="text-[10px] font-bold text-primary-container uppercase tracking-tighter">High Protein</p>
+<h5 class="font-bold">Rosemary Butter Ribeye</h5>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-around items-center h-16 px-4 bg-[#2d3449]/60 backdrop-blur-lg mx-auto w-[90%] max-w-md rounded-2xl shadow-[0_24px_40px_-12px_rgba(218,226,253,0.05)]">
+<div class="flex flex-col items-center justify-center text-[#F59E0B] relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-[#F59E0B] after:rounded-full after:shadow-[0_0_8px_#F59E0B]">
+<span class="material-symbols-outlined" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-[0.05em] font-medium mt-1">Curate</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#dae2fd]/50 hover:text-[#dae2fd] transition-colors">
+<span class="material-symbols-outlined" data-icon="kitchen">kitchen</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-[0.05em] font-medium mt-1">Pantry</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#dae2fd]/50 hover:text-[#dae2fd] transition-colors">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-[0.05em] font-medium mt-1">Library</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#dae2fd]/50 hover:text-[#dae2fd] transition-colors">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-[0.05em] font-medium mt-1">Profile</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saved Recipes - LETSCOOK</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#f0bd82",
+                    "on-tertiary-fixed-variant": "#004c6a",
+                    "on-tertiary": "#00344a",
+                    "on-primary-container": "#613b00",
+                    "primary-container": "#f59e0b",
+                    "on-error-container": "#ffdad6",
+                    "surface-container-lowest": "#060e20",
+                    "error-container": "#93000a",
+                    "tertiary": "#8fd5ff",
+                    "error": "#ffb4ab",
+                    "surface-container-high": "#222a3d",
+                    "on-secondary-fixed-variant": "#62400f",
+                    "secondary-fixed": "#ffddb8",
+                    "background": "#0b1326",
+                    "on-tertiary-fixed": "#001e2d",
+                    "on-secondary-fixed": "#2a1700",
+                    "on-primary-fixed": "#2a1700",
+                    "on-background": "#dae2fd",
+                    "surface-dim": "#0b1326",
+                    "on-surface-variant": "#d8c3ad",
+                    "on-error": "#690005",
+                    "on-secondary-container": "#ddac72",
+                    "on-secondary": "#472a00",
+                    "on-primary": "#472a00",
+                    "tertiary-fixed-dim": "#7fd0ff",
+                    "surface-container-low": "#131b2e",
+                    "primary-fixed": "#ffddb8",
+                    "surface-variant": "#2d3449",
+                    "on-surface": "#dae2fd",
+                    "surface-tint": "#ffb95f",
+                    "outline-variant": "#534434",
+                    "surface-container-highest": "#2d3449",
+                    "primary": "#ffc174",
+                    "inverse-on-surface": "#283044",
+                    "secondary-container": "#62400f",
+                    "outline": "#a08e7a",
+                    "inverse-surface": "#dae2fd",
+                    "surface-bright": "#31394d",
+                    "secondary-fixed-dim": "#f0bd82",
+                    "primary-fixed-dim": "#ffb95f",
+                    "on-primary-fixed-variant": "#653e00",
+                    "inverse-primary": "#855300",
+                    "surface": "#0b1326",
+                    "tertiary-container": "#1abdff",
+                    "surface-container": "#171f33",
+                    "tertiary-fixed": "#c5e7ff",
+                    "on-tertiary-container": "#004966"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0b1326; color: #dae2fd; }
+        .glass-card {
+            background: rgba(45, 52, 73, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #ffc174, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0b1326]/80 backdrop-blur-md flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-amber-500">menu</span>
+<h1 class="text-xl font-extrabold tracking-[-0.02em] text-amber-500 font-['Plus_Jakarta_SANS']">LETSCOOK</h1>
+</div>
+<div class="h-8 w-8 rounded-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a smiling young man in a clean studio setting with soft directional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD29RPEBQUg-PA4eE2djzaid5jk4sWDfklhc5GnTRfbLt7PKkoleDPpS2NPSBUXAJ65Poa_IYrqSwceaPdAwnsI2M-pTSA9UJ7Q8P3MwNpyQuqMWXH54Ev7zR501cqfi-TH37oEHQ5WITdJwLl7Lllb1KuQZ7j6fPfb4oAXtSmXpgUJ1A39r9rQs5ew5PCaDUtHaxmx4-Keo7gygxKnzxFRCo1B805ZYYL8PsnteB7DHMYC5k17UTF3UefKYTApP5zgNok7YOWfong"/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Editorial Header Section -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="text-amber-500 font-label text-[10px] uppercase tracking-[0.2em] mb-2 block">Your Collection</span>
+<h2 class="text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface">Saved Recipes</h2>
+<p class="text-on-surface-variant mt-4 max-w-md leading-relaxed">
+                        A curated selection of your favorite culinary inspirations, ready to be brought to life in your kitchen.
+                    </p>
+</div>
+<div class="flex gap-3">
+<button class="bg-surface-container-high px-5 py-2.5 rounded-xl flex items-center gap-2 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+<span class="font-label text-sm uppercase tracking-wider">Filter</span>
+</button>
+<button class="bg-surface-container-high px-5 py-2.5 rounded-xl flex items-center gap-2 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm">sort</span>
+<span class="font-label text-sm uppercase tracking-wider">Sort</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Bento Grid Layout for Saved Recipes -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group relative bg-surface-container-low rounded-[2rem] overflow-hidden transition-all duration-500 hover:translate-y-[-4px]">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="gourmet salmon poke bowl with fresh avocado, radish, and sesame seeds on a dark textured background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUcVzgJcV1yXmw8qN_mA0On29f1_wg-_zj44Iv8Xn-YQOj4kmnfh928wLrgJ-l5vswsagtsGk4F6irPyE2nkouAanjxwBWERrBWHKHYKzCEc1Gv53TWkW1OHNdGPan3ldmlAjsYAtPyxqkStt-GitvMTyz3pHGEAPu4al-G0SIzAueLBY8nZmrgqH3MaG5YHLkU6Fjub80dAxxEKgu6UTxj47JJ2DFFhRJDu7dgZVfHvS3v97Ezle1av480K2P6MGDa7_xZ2ixwOc"/>
+<div class="absolute top-4 right-4 z-10">
+<button class="w-10 h-10 rounded-full bg-surface/40 backdrop-blur-md flex items-center justify-center text-amber-500">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
+</div>
+<div class="p-8 -mt-20 relative z-10">
+<div class="flex gap-2 mb-3">
+<span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-500 text-[10px] font-bold uppercase tracking-widest">Healthy</span>
+<span class="px-3 py-1 rounded-full bg-tertiary/10 text-tertiary text-[10px] font-bold uppercase tracking-widest">15 Min</span>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-amber-500 transition-colors">Atlantic Salmon Bowl</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-6">Fresh wild-caught salmon paired with organic quinoa and a signature ginger-soy reduction.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-amber-500 text-sm">bolt</span>
+<span class="text-xs font-label uppercase tracking-widest text-on-surface/60">450 kcal</span>
+</div>
+<button class="p-2 rounded-lg bg-surface-container-highest text-amber-500">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 (Empty state logic if this were a single item, but let's populate) -->
+<div class="group relative bg-surface-container-low rounded-[2rem] overflow-hidden transition-all duration-500 hover:translate-y-[-4px]">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="colorful harvest salad with roasted sweet potatoes, kale, and pomegranate seeds on a dark ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX6Icx-YhWaMQKtJF80Gz8E5g11pO_CxkYZIj1gxgLT9r1TMWAlrxeRqYoICnKXhgR1qgBdG-0qxRcWFinADkQqCj0U56NVSF375boKgIAAFMTJJaRFyTq9EDGHzzgiUs_Z0_vg1MWlbsBpJF0prBXEvTDrkSB9iuxUA7xrfcbzhKJgrp8JFPssqs8ae5JJuRl9pp1Y36QYPARV4Hfeofm5w86Vcrblqo6eI1T-_jpy3P2V4H7C-IcYonoDygs8nDFOMe0oEm2f8g"/>
+<div class="absolute top-4 right-4 z-10">
+<button class="w-10 h-10 rounded-full bg-surface/40 backdrop-blur-md flex items-center justify-center text-amber-500">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
+</div>
+<div class="p-8 -mt-20 relative z-10">
+<div class="flex gap-2 mb-3">
+<span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-500 text-[10px] font-bold uppercase tracking-widest">Vegan</span>
+<span class="px-3 py-1 rounded-full bg-tertiary/10 text-tertiary text-[10px] font-bold uppercase tracking-widest">25 Min</span>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-amber-500 transition-colors">Autumn Harvest Salad</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-6">Roasted root vegetables combined with baby kale and a tangy lemon tahini dressing.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-amber-500 text-sm">bolt</span>
+<span class="text-xs font-label uppercase tracking-widest text-on-surface/60">320 kcal</span>
+</div>
+<button class="p-2 rounded-lg bg-surface-container-highest text-amber-500">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative bg-surface-container-low rounded-[2rem] overflow-hidden transition-all duration-500 hover:translate-y-[-4px]">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="thick blueberry smoothie bowl topped with sliced almonds, coconut flakes and fresh mint leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_0MzzRV3jy7NAYSO2iUKTvisPeSkMvqXSBKELars8Jr2fWbkwhuuNjPMBFERkYgs-A-6kTZeE4If9GsJdyT0tqg_k85oc1RnU9upGmQDtWYJSu4-gZQyDp2Y2dzTgCcSK2-Z1LkruzI9yBdEkteJBDeXUe9TS3VLvOWzEuMGU3wi3SdHxYQeDlysZiBwDEzWNAw-wUJSTHkqwjlBxS9_62r8RDfD3mAB4w9NtpvZ_jhR84uh2JYAnNp5NMxVpDEGTsO3qPrdSt6M"/>
+<div class="absolute top-4 right-4 z-10">
+<button class="w-10 h-10 rounded-full bg-surface/40 backdrop-blur-md flex items-center justify-center text-amber-500">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
+</div>
+<div class="p-8 -mt-20 relative z-10">
+<div class="flex gap-2 mb-3">
+<span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-500 text-[10px] font-bold uppercase tracking-widest">Breakfast</span>
+<span class="px-3 py-1 rounded-full bg-tertiary/10 text-tertiary text-[10px] font-bold uppercase tracking-widest">10 Min</span>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-amber-500 transition-colors">Berry Antioxidant Bowl</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-6">A powerful blend of organic forest berries, Greek yogurt, and house-made granola.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-amber-500 text-sm">bolt</span>
+<span class="text-xs font-label uppercase tracking-widest text-on-surface/60">280 kcal</span>
+</div>
+<button class="p-2 rounded-lg bg-surface-container-highest text-amber-500">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Empty State Section (Hidden unless no items) -->
+<!-- To show empty state, add 'flex' and remove 'hidden'. For demo, it is hidden. -->
+<div class="hidden flex-col items-center justify-center py-24 text-center">
+<div class="w-24 h-24 rounded-full bg-surface-container-low flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant">auto_awesome</span>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-4">No saved recipes yet</h3>
+<p class="text-on-surface-variant max-w-xs mx-auto mb-10 leading-relaxed">
+                Your culinary library is empty. Start exploring our curated collections to find your next meal.
+            </p>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold px-10 py-4 rounded-xl shadow-lg transition-transform hover:scale-105 active:scale-95">
+                Explore Recipes
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-around items-center px-4 py-3 mx-auto w-[90%] max-w-md bg-[#2d3449]/60 backdrop-blur-xl rounded-3xl shadow-[0_20px_40px_rgba(0,0,0,0.3)]">
+<a class="flex flex-col items-center justify-center text-[#dae2fd]/50 px-4 py-2 hover:bg-[#2d3449]/80 transition-all scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[10px] uppercase tracking-[0.05em] mt-1">Curate</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#dae2fd]/50 px-4 py-2 hover:bg-[#2d3449]/80 transition-all scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined">kitchen</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[10px] uppercase tracking-[0.05em] mt-1">Pantry</span>
+</a>
+<a class="flex flex-col items-center justify-center text-amber-500 bg-amber-500/10 rounded-xl px-4 py-2 hover:bg-[#2d3449]/80 transition-all scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[10px] uppercase tracking-[0.05em] mt-1">Library</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#dae2fd]/50 px-4 py-2 hover:bg-[#2d3449]/80 transition-all scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[10px] uppercase tracking-[0.05em] mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

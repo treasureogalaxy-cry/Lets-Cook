@@ -1,26 +1,203 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0b1326;
+  --surface: #0b1326;
+  --surface-dim: #0b1326;
+  --surface-bright: #31394d;
+  --surface-container-lowest: #060e20;
+  --surface-container-low: #131b2e;
+  --surface-container: #171f33;
+  --surface-container-high: #222a3d;
+  --surface-container-highest: #2d3449;
+  --surface-variant: #2d3449;
+  --primary: #ffc174;
+  --primary-container: #f59e0b;
+  --primary-fixed: #ffddb8;
+  --primary-fixed-dim: #ffb95f;
+  --on-primary: #472a00;
+  --on-primary-container: #613b00;
+  --secondary: #f0bd82;
+  --secondary-container: #62400f;
+  --secondary-fixed: #ffddb8;
+  --secondary-fixed-dim: #f0bd82;
+  --on-secondary: #472a00;
+  --on-secondary-container: #ddac72;
+  --tertiary: #8fd5ff;
+  --tertiary-container: #1abdff;
+  --tertiary-fixed: #c5e7ff;
+  --tertiary-fixed-dim: #7fd0ff;
+  --on-tertiary: #00344a;
+  --on-tertiary-container: #004966;
+  --on-surface: #dae2fd;
+  --on-surface-variant: #d8c3ad;
+  --on-background: #dae2fd;
+  --outline: #a08e7a;
+  --outline-variant: #534434;
+  --inverse-surface: #dae2fd;
+  --inverse-primary: #855300;
+  --inverse-on-surface: #283044;
+  --surface-tint: #ffb95f;
+  --error: #ffb4ab;
+  --error-container: #93000a;
+  --on-error: #690005;
+  --on-error-container: #ffdad6;
+}
+
+[data-theme="light"] {
+  --background: #f7f0e6;
+  --surface: #fffaf4;
+  --surface-dim: #eee6da;
+  --surface-bright: #ffffff;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f3eadf;
+  --surface-container: #ede1d2;
+  --surface-container-high: #e6d6c4;
+  --surface-container-highest: #dcc8b2;
+  --surface-variant: #dcc8b2;
+  --primary: #cc8a1f;
+  --primary-container: #f59e0b;
+  --on-primary: #fff7ec;
+  --on-primary-container: #4f2f00;
+  --secondary: #8f5f16;
+  --secondary-container: #e8caa0;
+  --on-secondary: #fff9f1;
+  --on-secondary-container: #593300;
+  --tertiary: #006a94;
+  --tertiary-container: #d0effd;
+  --on-tertiary: #ffffff;
+  --on-tertiary-container: #00344a;
+  --on-surface: #1d2230;
+  --on-surface-variant: #5d5548;
+  --on-background: #1d2230;
+  --outline: #8a785f;
+  --outline-variant: #b7a792;
+  --inverse-surface: #1d2230;
+  --inverse-primary: #ffc174;
+  --inverse-on-surface: #fffaf4;
+  --surface-tint: #f59e0b;
 }
 
 @theme inline {
   --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-surface-dim: var(--surface-dim);
+  --color-surface-bright: var(--surface-bright);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-surface-variant: var(--surface-variant);
+  --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+  --color-primary-fixed: var(--primary-fixed);
+  --color-primary-fixed-dim: var(--primary-fixed-dim);
+  --color-on-primary: var(--on-primary);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-secondary: var(--secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-secondary-fixed: var(--secondary-fixed);
+  --color-secondary-fixed-dim: var(--secondary-fixed-dim);
+  --color-on-secondary: var(--on-secondary);
+  --color-on-secondary-container: var(--on-secondary-container);
+  --color-tertiary: var(--tertiary);
+  --color-tertiary-container: var(--tertiary-container);
+  --color-tertiary-fixed: var(--tertiary-fixed);
+  --color-tertiary-fixed-dim: var(--tertiary-fixed-dim);
+  --color-on-tertiary: var(--on-tertiary);
+  --color-on-tertiary-container: var(--on-tertiary-container);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-on-background: var(--on-background);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  --color-inverse-surface: var(--inverse-surface);
+  --color-inverse-primary: var(--inverse-primary);
+  --color-inverse-on-surface: var(--inverse-on-surface);
+  --color-surface-tint: var(--surface-tint);
+  --color-error: var(--error);
+  --color-error-container: var(--error-container);
+  --color-on-error: var(--on-error);
+  --color-on-error-container: var(--on-error-container);
+  --font-body: var(--font-plus-jakarta);
+  --font-headline: var(--font-plus-jakarta);
+  --font-label: var(--font-plus-jakarta);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    background: var(--surface);
+    color: var(--on-surface);
+  }
+
+  body {
+    min-height: 100dvh;
+    background: var(--surface);
+    color: var(--on-surface);
+    font-family: var(--font-plus-jakarta), sans-serif;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer utilities {
+  .material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  }
+
+  .material-filled {
+    font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24;
+  }
+
+  .glassmorphism {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .glass-card {
+    background: rgba(45, 52, 73, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .premium-gradient {
+    background: linear-gradient(135deg, #ffc174 0%, #f59e0b 100%);
+  }
+
+  .tonal-transition-bg {
+    background: linear-gradient(to bottom, rgba(11, 19, 38, 0.8) 0%, rgba(11, 19, 38, 0.4) 100%);
+  }
+
+  .bg-step-warm {
+    background: radial-gradient(circle at center, #1a1612 0%, #0b1326 100%);
+  }
+
+  .hide-scrollbar::-webkit-scrollbar,
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hide-scrollbar,
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .rounded-lg {
+    border-radius: 0.25rem;
+  }
+
+  .rounded-xl {
+    border-radius: 0.5rem;
+  }
+
+  .rounded-full {
+    border-radius: 0.75rem;
+  }
 }

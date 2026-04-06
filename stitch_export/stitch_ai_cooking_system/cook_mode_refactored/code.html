@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LETSCOOK - Cook Mode</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#00344a",
+                    "on-secondary-fixed": "#2a1700",
+                    "surface-dim": "#0b1326",
+                    "background": "#0b1326",
+                    "secondary-fixed": "#ffddb8",
+                    "on-secondary": "#472a00",
+                    "inverse-surface": "#dae2fd",
+                    "surface-container-low": "#131b2e",
+                    "on-surface": "#dae2fd",
+                    "primary-fixed": "#ffddb8",
+                    "on-background": "#dae2fd",
+                    "on-primary-fixed": "#2a1700",
+                    "inverse-primary": "#855300",
+                    "on-tertiary-fixed": "#001e2d",
+                    "error-container": "#93000a",
+                    "inverse-on-surface": "#283044",
+                    "surface-variant": "#2d3449",
+                    "on-error-container": "#ffdad6",
+                    "surface": "#0b1326",
+                    "secondary-container": "#62400f",
+                    "surface-tint": "#ffb95f",
+                    "on-tertiary-container": "#004966",
+                    "tertiary-container": "#1abdff",
+                    "surface-container-lowest": "#060e20",
+                    "on-secondary-container": "#ddac72",
+                    "surface-container": "#171f33",
+                    "primary-container": "#f59e0b",
+                    "tertiary-fixed": "#c5e7ff",
+                    "error": "#ffb4ab",
+                    "on-tertiary-fixed-variant": "#004c6a",
+                    "on-primary": "#472a00",
+                    "surface-bright": "#31394d",
+                    "on-primary-fixed-variant": "#653e00",
+                    "outline": "#a08e7a",
+                    "on-primary-container": "#613b00",
+                    "secondary-fixed-dim": "#f0bd82",
+                    "surface-container-high": "#222a3d",
+                    "secondary": "#f0bd82",
+                    "tertiary": "#8fd5ff",
+                    "on-secondary-fixed-variant": "#62400f",
+                    "on-error": "#690005",
+                    "on-surface-variant": "#d8c3ad",
+                    "primary": "#ffc174",
+                    "outline-variant": "#534434",
+                    "primary-fixed-dim": "#ffb95f",
+                    "tertiary-fixed-dim": "#7fd0ff",
+                    "surface-container-highest": "#2d3449"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .timer-ring {
+            stroke-dasharray: 283;
+            stroke-dashoffset: 70;
+        }
+        /* Subtle warmth for searing step */
+        .bg-step-warm {
+            background: radial-gradient(circle at center, #1a1612 0%, #0b1326 100%);
+        }
+        .glass-panel {
+            background: rgba(45, 52, 73, 0.4);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container overflow-hidden">
+<!-- Top Navigation Anchor (Shared Component) -->
+<header class="bg-[#0b1326]/60 backdrop-blur-xl fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#F59E0B]" data-icon="restaurant">restaurant</span>
+<h1 class="text-xl font-bold tracking-tighter text-[#dae2fd]">LETSCOOK</h1>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-[0.05em] font-medium text-[#dae2fd]/50">Step 3 of 8</span>
+<button class="hover:opacity-80 transition-opacity text-[#dae2fd]/70">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+</header>
+<!-- Cook Mode Focus Canvas -->
+<main class="relative h-screen w-full flex flex-col items-center justify-center bg-step-warm px-6">
+<!-- Background Imagery (Faded/Atmospheric) -->
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+<img alt="" class="w-full h-full object-cover grayscale" data-alt="Close-up of a premium steak searing in a cast iron pan with dancing orange flames and soft smoke in a dark kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdE0busQvW6sOWZiomyDBGYYALMVNLVQq8HwgZL_IeLgG8XZpAbqrJgHUYzlaFw5nnGb0Og_uE-HfSc_2QxmxKLHvvQ5j--6j4ptd4yJ0nVYWfVFs0WXewvNx_PJL6ra4Ti8IDvPbQLEdbZLhbH91-wAFFLK2KRvGlJNm1oxmBWZVkLCnvrzMCg5ztTv6xBmSgrzdLM2YscZvEu5s8tzu38v-Zs5o9IfZVG4VsLo8soxw4kUV5v7xDAiN8FrrCp0S_iPOJxN5wEHM"/>
+<div class="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background"></div>
+</div>
+<!-- Content Shell -->
+<div class="relative z-10 w-full max-w-4xl flex flex-col items-center text-center">
+<!-- Context Chip -->
+<div class="mb-12">
+<span class="bg-secondary-container text-on-secondary-container px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-widest">
+                    Active Heat: Searing
+                </span>
+</div>
+<!-- Focus Text Step -->
+<div class="mb-16 space-y-4">
+<h2 class="text-on-surface-variant font-headline text-lg tracking-wide uppercase font-medium opacity-60">The Action</h2>
+<p class="text-4xl md:text-6xl font-headline font-extrabold tracking-tight leading-[1.1] text-on-surface max-w-3xl">
+                    Sear the ribeye for <span class="text-primary">4 minutes</span> until a deep mahogany crust forms.
+                </p>
+</div>
+<!-- Functional Timer Circle -->
+<div class="relative flex items-center justify-center mb-20 group">
+<svg class="w-64 h-64 md:w-80 md:h-80 transform -rotate-90">
+<circle class="stroke-surface-container-highest fill-transparent" cx="50%" cy="50%" r="48%" stroke-width="4">
+</circle>
+<circle class="timer-ring stroke-primary-container fill-transparent transition-all duration-1000" cx="50%" cy="50%" r="48%" stroke-linecap="round" stroke-width="4">
+</circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="text-6xl md:text-8xl font-headline font-light tracking-tighter text-on-surface">03:42</span>
+<div class="mt-2 flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="timer">timer</span>
+<span class="text-xs font-bold tracking-widest uppercase">Remaining</span>
+</div>
+</div>
+<!-- Floating Pulse Play/Pause -->
+<button class="absolute -bottom-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg shadow-primary/20 scale-100 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="pause" data-weight="fill" style="font-variation-settings: 'FILL' 1;">pause</span>
+</button>
+</div>
+<!-- Proximity Ingredients (Secondary Intelligence) -->
+<div class="flex gap-4 mb-12">
+<div class="surface-container-highest/40 backdrop-blur-md px-6 py-4 rounded-xl flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg overflow-hidden bg-surface-container">
+<img alt="" class="w-full h-full object-cover" data-alt="High-quality sea salt crystals scattered on a dark slate surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYG13pzgPX3TXEc8QPl_6UjyM_47ky9T3Zf4RQpYvaBsxv00amiuceCOTscGVjKRUxpGuTjVE-x3Cqv7Ib7QLh5357rvjVPXVShw7xg9hDYStdNp5S0JQNqDggY_wLqpx3fOVpK4aYbkiA-V0nROuFdAywjJXN-3cHAiBFxXsIJrS_M9Saa5Rd8IstNzdunORSqm6KePfTRuwIi3jhW38mSwEOBLuoD8mBA8MoZi31n4A09-mg2ueJ_tcmuJjimbUbg84amzH-7rk"/>
+</div>
+<div class="text-left">
+<p class="text-[10px] uppercase tracking-wider text-on-surface-variant font-bold">In-Use</p>
+<p class="text-sm font-medium text-on-surface">Maldon Sea Salt</p>
+</div>
+</div>
+<div class="surface-container-highest/40 backdrop-blur-md px-6 py-4 rounded-xl flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg overflow-hidden bg-surface-container">
+<img alt="" class="w-full h-full object-cover" data-alt="Fresh sprigs of vibrant green rosemary on a dark rustic wooden background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLZKo4w6txHlczKoIhdwTNijTea_ESzBJY3guqma2EX68jlwauBlPJ6XuybbNbACZ3uf7nbay8sfptdIeMsMLPT0OYRCT7Cm3sGGSWAdWk6GEjmrjL2pQqK51K-1lE4ufhsrfXCEoodvt7ynBoXW6Vts-Xpx5TGck563M_QMtETimsbal6SZEneS-xX75hTkCytmlLX7BGhSjeHWjZsL7keHIonvZb7pZmzQ1xzBilzbkZ7eZtjTG9xrSde0aV5FKfc0wcshomlF0"/>
+</div>
+<div class="text-left">
+<p class="text-[10px] uppercase tracking-wider text-on-surface-variant font-bold">Up Next</p>
+<p class="text-sm font-medium text-on-surface">Fresh Rosemary</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Controls (Linear Navigation) -->
+<nav class="fixed bottom-0 left-0 right-0 h-32 flex items-center justify-between px-8 md:px-24 z-50 pointer-events-none">
+<button class="pointer-events-auto flex items-center gap-4 group">
+<div class="w-14 h-14 rounded-full flex items-center justify-center border border-outline-variant group-hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span>
+</div>
+<div class="hidden md:block text-left">
+<span class="block text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Previous</span>
+<span class="text-sm font-medium text-on-surface/60">Seasoning</span>
+</div>
+</button>
+<button class="pointer-events-auto flex items-center gap-4 group">
+<div class="text-right hidden md:block">
+<span class="block text-[10px] uppercase tracking-widest text-primary font-bold">Next Step</span>
+<span class="text-sm font-medium text-on-surface">Butter Basting</span>
+</div>
+<div class="w-14 h-14 rounded-full flex items-center justify-center bg-gradient-to-br from-primary to-primary-container text-on-primary shadow-xl shadow-primary/10 group-hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</button>
+</nav>
+<!-- Subtle Progress Bar -->
+<div class="fixed bottom-0 left-0 w-full h-1 bg-surface-container">
+<div class="h-full bg-primary-container" style="width: 37.5%"></div>
+</div>
+<!-- Background Layer for Soft Tonal Shift -->
+<div class="fixed inset-0 bg-surface-container-lowest mix-blend-overlay opacity-30 pointer-events-none z-[-1]"></div>
+</body></html>

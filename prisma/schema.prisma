@@ -1,0 +1,164 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum Theme {
+  DARK
+  LIGHT
+}
+
+enum CookingStatus {
+  IN_PROGRESS
+  PAUSED
+  COMPLETED
+  ABANDONED
+}
+
+model User {
+  id              String            @id @default(cuid())
+  name            String?
+  email           String            @unique
+  emailVerified   DateTime?
+  image           String?
+  passwordHash    String
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  preferences     UserPreference?
+  accounts        Account[]
+  sessions        Session[]
+  recipes         Recipe[]          @relation("AuthorRecipes")
+  savedRecipes    SavedRecipe[]
+  suggestionCache SuggestionCache[]
+  cookingSessions CookingSession[]
+}
+
+model UserPreference {
+  id                   String   @id @default(cuid())
+  userId               String   @unique
+  dietPreferences      String   @default("[]")
+  nutritionGoal        String   @default("Balanced")
+  preferredMoods       String   @default("[]")
+  pantryStaples        String   @default("[]")
+  theme                Theme    @default(DARK)
+  notificationsEnabled Boolean  @default(false)
+  handsFreeMode        Boolean  @default(true)
+  offlineCacheEnabled  Boolean  @default(true)
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+  user                 User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Recipe {
+  id                 String           @id @default(cuid())
+  authorId           String?
+  generationKey      String           @unique
+  slug               String           @unique
+  title              String
+  summary            String
+  difficulty         String
+  mood               String
+  whyThisMeal        String
+  efficiencyNote     String
+  bioSyncNote        String
+  quickCleanNote     String
+  pantryUsagePercent Int
+  matchScore         Int
+  servings           Int
+  prepMinutes        Int
+  cookMinutes        Int
+  totalMinutes       Int
+  heroImageKey       String
+  pantryGap          String           @default("[]")
+  tags               String           @default("[]")
+  nutrition          String
+  ingredients        String
+  steps              String
+  rawJson            String
+  createdAt          DateTime         @default(now())
+  updatedAt          DateTime         @updatedAt
+  author             User?            @relation("AuthorRecipes", fields: [authorId], references: [id], onDelete: SetNull)
+  savedBy            SavedRecipe[]
+  cookingSessions    CookingSession[]
+}
+
+model SuggestionCache {
+  id           String   @id @default(cuid())
+  key          String   @unique
+  userId       String
+  filters      String
+  responseJson String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, updatedAt])
+}
+
+model SavedRecipe {
+  id        String   @id @default(cuid())
+  userId    String
+  recipeId  String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  recipe    Recipe   @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, recipeId])
+}
+
+model CookingSession {
+  id                   String        @id @default(cuid())
+  userId               String
+  recipeId             String
+  currentStep          Int           @default(0)
+  remainingStepSeconds Int           @default(0)
+  isPaused             Boolean       @default(false)
+  status               CookingStatus @default(IN_PROGRESS)
+  progressPercent      Float         @default(0)
+  createdAt            DateTime      @default(now())
+  updatedAt            DateTime      @updatedAt
+  completedAt          DateTime?
+  user                 User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  recipe               Recipe        @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+
+  @@index([userId, status, updatedAt])
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}

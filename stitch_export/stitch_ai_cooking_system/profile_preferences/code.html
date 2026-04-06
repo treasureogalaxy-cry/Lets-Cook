@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#f0bd82",
+                        "on-tertiary-fixed-variant": "#004c6a",
+                        "on-tertiary": "#00344a",
+                        "on-primary-container": "#613b00",
+                        "primary-container": "#f59e0b",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-lowest": "#060e20",
+                        "error-container": "#93000a",
+                        "tertiary": "#8fd5ff",
+                        "error": "#ffb4ab",
+                        "surface-container-high": "#222a3d",
+                        "on-secondary-fixed-variant": "#62400f",
+                        "secondary-fixed": "#ffddb8",
+                        "background": "#0b1326",
+                        "on-tertiary-fixed": "#001e2d",
+                        "on-secondary-fixed": "#2a1700",
+                        "on-primary-fixed": "#2a1700",
+                        "on-background": "#dae2fd",
+                        "surface-dim": "#0b1326",
+                        "on-surface-variant": "#d8c3ad",
+                        "on-error": "#690005",
+                        "on-secondary-container": "#ddac72",
+                        "on-secondary": "#472a00",
+                        "on-primary": "#472a00",
+                        "tertiary-fixed-dim": "#7fd0ff",
+                        "surface-container-low": "#131b2e",
+                        "primary-fixed": "#ffddb8",
+                        "surface-variant": "#2d3449",
+                        "on-surface": "#dae2fd",
+                        "surface-tint": "#ffb95f",
+                        "outline-variant": "#534434",
+                        "surface-container-highest": "#2d3449",
+                        "primary": "#ffc174",
+                        "inverse-on-surface": "#283044",
+                        "secondary-container": "#62400f",
+                        "outline": "#a08e7a",
+                        "inverse-surface": "#dae2fd",
+                        "surface-bright": "#31394d",
+                        "secondary-fixed-dim": "#f0bd82",
+                        "primary-fixed-dim": "#ffb95f",
+                        "on-primary-fixed-variant": "#653e00",
+                        "inverse-primary": "#855300",
+                        "surface": "#0b1326",
+                        "tertiary-container": "#1abdff",
+                        "surface-container": "#171f33",
+                        "tertiary-fixed": "#c5e7ff",
+                        "on-tertiary-container": "#004966"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-32 selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0b1326]/80 backdrop-blur-md">
+<div class="flex items-center justify-between px-6 h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="tap-highlight-none text-amber-500 hover:text-amber-400 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-xl font-extrabold tracking-[-0.02em] text-amber-500 font-['Plus_Jakarta_SANS']">LETSCOOK</h1>
+</div>
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container/20 ring-4 ring-background">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="Close-up portrait of a professional male chef smiling in a high-end kitchen, soft cinematic lighting, shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQYDUBZYAF9DYJzdVZaJWG8fFpGPrFJHfkaCfkQkdpSDHitYNBq--I7YHLUmC3j8Nr8gOtWOzV2bTTLwKHCQHYeeImUfX6-GOqBqO3oyQ4BcWUGRfGKPZu_EPeu6LTajkDd7k3lcu1lwJDaOAPxump-d8rpi4BqP5Oqw_KgpatAoOLnnfq13BeZR7XNoYeOwcJvjeTAXAexLrMVA5kg1r5RI0vz3ZYcKqCEzJAMd8Sl08IXy7h4WUcTSqGIOpUhl86e46aUUk6X7I"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-7xl mx-auto">
+<!-- Hero Profile Section -->
+<section class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-[0.05em] font-bold rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+                    Master Chef Level
+                </div>
+<h2 class="text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface leading-tight">Julian<br/>Anderson</h2>
+<div class="flex gap-10 pt-4">
+<div>
+<p class="text-2xl font-bold text-primary">128</p>
+<p class="text-[10px] uppercase tracking-[0.05em] text-on-surface-variant font-bold">Meals cooked</p>
+</div>
+<div>
+<p class="text-2xl font-bold text-primary">42</p>
+<p class="text-[10px] uppercase tracking-[0.05em] text-on-surface-variant font-bold">Saved recipes</p>
+</div>
+</div>
+</div>
+<!-- Preferences Bento Block -->
+<div class="grid grid-cols-2 gap-4 w-full md:w-auto">
+<div class="bg-surface-container-low p-6 rounded-3xl min-w-[160px]">
+<span class="material-symbols-outlined text-primary mb-3">eco</span>
+<p class="text-[10px] uppercase tracking-[0.05em] text-on-surface-variant font-bold mb-1">Diet type</p>
+<p class="font-bold">Plant-based</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-3xl min-w-[160px]">
+<span class="material-symbols-outlined text-primary mb-3">bolt</span>
+<p class="text-[10px] uppercase tracking-[0.05em] text-on-surface-variant font-bold mb-1">Goals</p>
+<p class="font-bold">High-protein</p>
+</div>
+</div>
+</section>
+<!-- Continue Cooking Section -->
+<section class="mb-12">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-xl font-bold tracking-tight">Continue Cooking</h3>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+                    Last session
+                    <span class="material-symbols-outlined text-sm">arrow_forward_ios</span>
+</button>
+</div>
+<div class="relative group overflow-hidden rounded-3xl bg-surface-container-low">
+<div class="grid md:grid-cols-2">
+<div class="relative h-64 md:h-80">
+<img alt="Recent recipe" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700" data-alt="Vibrant Mediterranean Buddha bowl with roasted chickpeas, kale, and tahini dressing on a dark slate surface, moody atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSyBiJevfMyXzPSaTwemRShcCdcchs3xVOtu61RrzwM5qhjCIFI-fKgbm_nRqRxuxIgt0rsCKOjzfOAlkv8ywcQDeowdU1zkAWuDfjdCoYZPfejnfGvpte-zsyYP-hK_txSkhKC9tLaC8gBzV7nOqMat5XEA_DQVIrbA3QCodfNGjcvs0jmURWf7sHgVdi43WrzYOSpIUSgR4WOP9_ZE3eVZt4IVsT_mgctpbzmWo1s_56d2pb6XOXrh3skXeQxJ3aq2-ahFDzJYI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent"></div>
+</div>
+<div class="p-8 flex flex-col justify-center">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container text-[10px] font-bold uppercase tracking-wider rounded-lg">Vegan</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold uppercase tracking-wider rounded-lg">15 MIN LEFT</span>
+</div>
+<h4 class="text-3xl font-bold mb-4 leading-tight">Spiced Chickpea &amp; Kale Harvest Bowl</h4>
+<p class="text-on-surface-variant mb-8 line-clamp-2">You were on Step 4: Sautéing the chickpeas with smoked paprika and cumin.</p>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-4 rounded-xl font-bold flex items-center justify-center gap-2 w-fit hover:shadow-lg transition-all active:scale-95">
+<span class="material-symbols-outlined">play_circle</span>
+                            RESUME COOKING
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Saved Recipes Grid -->
+<section>
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold tracking-tight">Saved Recipes</h3>
+<div class="flex gap-2">
+<button class="p-2 rounded-xl bg-surface-container-low text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+<button class="p-2 rounded-xl bg-surface-container-low text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Recipe Card 1 -->
+<div class="bg-surface-container-low rounded-3xl overflow-hidden group">
+<div class="relative h-48 overflow-hidden">
+<img alt="Saved recipe" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Healthy salad bowl with quinoa, avocado, and fresh greens on a minimalist dark ceramic plate, bright soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADtXPRZ8MEeogaGv23Pau1JyZAMyqEPY0mOng8VYRqdlHLukenDHhf5GsQWbyLcRcfgN8h4BqirEOs6_pt7qTUMm3kOhQOxicgED6_jjSNMut6N8LX6-UwDsQHPN2mw6-rr_LUtOBvqh-9Fn7pFhF23cDwlGWlgnCbsTMBD2-VKqeJ9Q3l3mKEua3x3HFV3O4OJ9JCGCRB60W7-HtVzi8JWKfo_6wMP_gfld5Vhtxr4cmA0abUn3dpMhTtFVo7zkjtgDdwdd16EKY"/>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-background/60 backdrop-blur-md flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+</div>
+<div class="p-5">
+<h5 class="font-bold text-lg mb-2">Quinoa &amp; Avocado Zen Bowl</h5>
+<div class="flex items-center justify-between text-[10px] uppercase font-bold text-on-surface-variant tracking-wider">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">schedule</span> 20 mins</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">star</span> 4.9 (12k)</span>
+</div>
+</div>
+</div>
+<!-- Recipe Card 2 -->
+<div class="bg-surface-container-low rounded-3xl overflow-hidden group">
+<div class="relative h-48 overflow-hidden">
+<img alt="Saved recipe" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close-up of vibrant vegetable pasta with cherry tomatoes and basil leaves, dramatic contrast, rustic elegant styling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqFGQdqwDekYdFeSyS1Z69fvDz1zfOaEA0GtlgwJL-lRhzCm9sKV3U-oACAe5-X98pGtd3G_u4sTXhZ8Znoi8Wbju1gshRRmrIcHGnpTEfCSZQekW930fOZXnYPXhGFmibZiz0spyWZ90lQ2SyL9we0KmsuKVsRR5iM0TUKUyz-kXvCLDsqou8Ct8WMP4j8WFgIxlXMaWsIietNSW5sbZy37svisrb220Rgf5E_lk0uot5H34-XWo2xMOvjkUi8wRFW_R17j_m0Uo"/>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-background/60 backdrop-blur-md flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+</div>
+<div class="p-5">
+<h5 class="font-bold text-lg mb-2">Heirloom Tomato Arrabbiata</h5>
+<div class="flex items-center justify-between text-[10px] uppercase font-bold text-on-surface-variant tracking-wider">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">schedule</span> 15 mins</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">star</span> 4.7 (8k)</span>
+</div>
+</div>
+</div>
+<!-- Recipe Card 3 -->
+<div class="bg-surface-container-low rounded-3xl overflow-hidden group">
+<div class="relative h-48 overflow-hidden">
+<img alt="Saved recipe" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Artisanal flatbread with caramelized onions, arugula, and balsamic glaze on a wooden board, warm golden lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVYvry0u0RJ_abeCrQyO-3uWtoqIX3PDp1cwG4_c8itvlhe6YNvO_vzY7hERkwN77xGifNQRVDQBdc4E1jzlYVHmu-j_Wzb1svpu3IHYv3BQ0ttyyJm_alB5UiZESSCVy1xUoQGxV0ySXt0Fa_qXOW_l8HElopBg1BBqnPFQe6uY05TTELgCbqtSbZ-O2ssdRUl1yVyrKpN7IuxSzE6smvPfAjdUximyUdXfvHMN5qsx4JWVUnI4RRPHfaFfWht84lnkOevX5HYyA"/>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-background/60 backdrop-blur-md flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+</div>
+<div class="p-5">
+<h5 class="font-bold text-lg mb-2">Caramelized Onion Flatbread</h5>
+<div class="flex items-center justify-between text-[10px] uppercase font-bold text-on-surface-variant tracking-wider">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">schedule</span> 35 mins</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">star</span> 5.0 (2k)</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-around items-center px-4 py-3 mx-auto fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-3xl bg-[#2d3449]/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.3)]">
+<a class="flex flex-col items-center justify-center text-[#dae2fd]/50 px-4 py-2 hover:bg-[#2d3449]/80 transition-all scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[10px] uppercase tracking-[0.05em] mt-1">Curate</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#dae2fd]/50 px-4 py-2 hover:bg-[#2d3449]/80 transition-all scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">kitchen</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[10px] uppercase tracking-[0.05em] mt-1">Pantry</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#dae2fd]/50 px-4 py-2 hover:bg-[#2d3449]/80 transition-all scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[10px] uppercase tracking-[0.05em] mt-1">Library</span>
+</a>
+<a class="flex flex-col items-center justify-center text-amber-500 bg-amber-500/10 rounded-xl px-4 py-2 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[10px] uppercase tracking-[0.05em] mt-1">Profile</span>
+</a>
+</nav>
+</body></html>
